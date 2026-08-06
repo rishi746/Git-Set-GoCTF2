@@ -13,3 +13,5 @@ The timeout must be a positive integer.
 ## Unexpected debugging output
 
 Confirm that the logging level is set to `info`.
+
+If debug output appears after a rollback, confirm the previous logging profile was not restored.

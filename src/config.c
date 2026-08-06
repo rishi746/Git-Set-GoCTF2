@@ -24,7 +24,7 @@ void config_print(const AppConfig *config)
 
     printf("Application: %s\n", config->app_name);
     printf("Environment: %s\n", config->environment);
-    printf("Status: %s\n", config->deployment_status);
+    printf("Deployment status: %s\n", config->deployment_status);
     printf("Log level: %s\n", config->log_level);
     printf("Timeout: %d seconds\n", config->timeout);
 }
