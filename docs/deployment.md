@@ -11,6 +11,4 @@ Required values include:
 - Logging level
 - Request timeout
 
-Authentication settings should be reviewed with the release checklist before promotion.
-
 Production deployments should use `LOG_LEVEL=info`.
